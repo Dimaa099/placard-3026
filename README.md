@@ -6,7 +6,7 @@
 
 Entry for [Placard from 3026: Explain a 2026 Household Object to Future Archaeologists](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae) — one sentence of museum copy, a year-3026 gallery wall card beside an ordinary 2026 household object.
 
-> Remote control, 2026: a handheld slab of twenty-six buttons, of which its owner regularly pressed three, used to summon moving pictures from across the room and, twice a year, to vanish inside the sofa.
+> Remote control, 2026: a handheld slab of twenty-six buttons, of which its owner pressed three, used to summon moving pictures from across the room, revived by shaking when its batteries faded, and twice a year lost inside the sofa.
 
 ## Run it
 

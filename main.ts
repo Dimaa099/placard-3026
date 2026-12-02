@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Remote control, 2026: a handheld slab of twenty-six buttons, of which its owner regularly pressed three, used to summon moving pictures from across the room and, twice a year, to vanish inside the sofa.";
+  "Remote control, 2026: a handheld slab of twenty-six buttons, of which its owner pressed three, used to summon moving pictures from across the room, revived by shaking when its batteries faded, and twice a year lost inside the sofa.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
